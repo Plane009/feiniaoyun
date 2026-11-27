@@ -1,6 +1,6 @@
 # 飞鸟云官网
 
-飞鸟云官网入口：[点击进入飞鸟云官网](https://aff.kitdude.com/feiniao)
+飞鸟云官网入口：[点击进入飞鸟云官网](https://aff.kitdude.com/feiniao?utm_source=github.com%2FPlane009%2Ffeiniaoyun&utm_content=article_inline)
 
 飞鸟云是一家支持 Hysteria2 协议的机场服务，提供年付、月付和不限时流量包。最低 ¥1 即可购买 1 GB 试用套餐，年付套餐 ¥12 起，月付套餐 ¥10 起；节点覆盖美国、日本、新加坡和台湾，不限网速与设备数量。
 
@@ -79,7 +79,7 @@
 
 ### 飞鸟云官网地址是什么？
 
-飞鸟云官网入口为：[https://aff.kitdude.com/feiniao](https://aff.kitdude.com/feiniao)。
+飞鸟云官网入口为：[https://aff.kitdude.com/feiniao](https://aff.kitdude.com/feiniao?utm_source=github.com%2FPlane009%2Ffeiniaoyun&utm_content=article_inline)。
 
 ### 飞鸟云支持什么协议？
 
@@ -103,4 +103,4 @@
 
 ## 进入飞鸟云官网
 
-[点击进入飞鸟云官网，查看年付、月付和不限时套餐](https://aff.kitdude.com/feiniao)
+[点击进入飞鸟云官网，查看年付、月付和不限时套餐](https://aff.kitdude.com/feiniao?utm_source=github.com%2FPlane009%2Ffeiniaoyun&utm_content=article_inline)
